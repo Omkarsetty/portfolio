@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Medisetty Omkar is a CSE (IoT) student building full-stack applications and AI-powered tools. Explore his projects, skills, and resume.">
+  <title>Medisetty Omkar | Full-Stack & AI Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">Omkar<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">CSE (IoT) Student · Full-Stack & AI Developer</p>
+        <h1 id="hero-title">Hi, I'm <span>Medisetty Omkar.</span></h1>
+        <p class="hero-description">
+          I build full-stack applications and AI-powered tools, with a special
+          interest in retrieval-augmented generation. I'm pursuing a B.Tech in
+          Computer Science and Engineering (IoT), graduating in May 2027.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects</a>
+          <a class="button button-outline" href="resume.pdf" download>Download resume</a>
+          <a class="button button-text" href="#contact">Get in touch</a>
+        </div>
+        <p class="availability"><span class="status-dot"></span> Open to internship opportunities</p>
+      </div>
+      <aside class="profile-card" aria-label="Portfolio highlights">
+        <p class="profile-kicker">Building practical software</p>
+        <div class="profile-stat">
+          <strong>92.5%</strong>
+          <span>FinSage retrieval recall</span>
+        </div>
+        <div class="profile-stat">
+          <strong>100+</strong>
+          <span>DSA problems solved</span>
+        </div>
+        <div class="profile-stat">
+          <strong>May 2027</strong>
+          <span>B.Tech expected graduation</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section section-muted" id="about" aria-labelledby="about-title">
+      <div class="container narrow">
+        <p class="section-label">A little about me</p>
+        <h2 id="about-title">Curious mind. Practical builder.</h2>
+        <p class="section-intro">
+          I'm a Computer Science and Engineering (Internet of Things) student
+          at Keshav Memorial College of Engineering. I enjoy turning ideas into
+          useful software and learning by building, from full-stack web apps to
+          retrieval systems for financial and healthcare information.
+        </p>
+        <div class="education-card">
+          <span class="education-label">Education</span>
+          <div>
+            <h3>Keshav Memorial College of Engineering</h3>
+            <p>B.Tech, Computer Science and Engineering (IoT)</p>
+          </div>
+          <span class="education-result">Expected May 2027 <span>·</span> CGPA 7.5</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <p class="section-label">Selected work</p>
+      <h2 id="projects-title">Projects built to solve real problems</h2>
+      <p class="section-subtitle">A closer look at my work in AI, retrieval, and full-stack development.</p>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">✦</div>
+          <p class="project-type">Financial AI · Retrieval-Augmented Generation</p>
+          <h3>FinSage</h3>
+          <p class="project-description">
+            A compliance-aware financial document Q&amp;A application that combines
+            semantic and keyword retrieval to help users find answers in financial filings.
+          </p>
+          <ul class="project-highlights">
+            <li>Combined BM25, BGE-M3 dense embeddings, metadata-aware retrieval, and HyDE query expansion; achieved 92.5% recall and a reported 24% accuracy improvement.</li>
+            <li>Built a DPO- and LoRA-fine-tuned reranking module, improving Top-5 precision by 18%.</li>
+            <li>Delivered real-time financial question answering through a full-stack application.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>Python</li><li>PyTorch</li><li>Transformers</li><li>FAISS</li>
+            <li>BM25</li><li>Next.js</li><li>TypeScript</li>
+          </ul>
+          <a class="project-link" href="https://github.com/Omkarsetty" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">⌘</div>
+          <p class="project-type">Healthcare AI · Full-Stack</p>
+          <h3>MedRAG</h3>
+          <p class="project-description">
+            An AI healthcare information assistant that uses retrieval-augmented
+            generation to provide context-aware answers from medical information.
+          </p>
+          <ul class="project-highlights">
+            <li>Built a retrieval pipeline over a 4.4 GB FAISS vector index, with typical responses in 2–3 seconds.</li>
+            <li>Developed a FastAPI backend with JWT authentication and role-based access control.</li>
+            <li>Optimized vector retrieval and containerized the application with Docker for cloud-ready deployment.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>FastAPI</li><li>FAISS</li><li>Gemini API</li><li>Docker</li><li>AWS</li>
+          </ul>
+          <a class="project-link" href="https://medrag-sitee.vercel.app/" target="_blank" rel="noopener noreferrer">Visit the MedRAG site <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">⌁</div>
+          <p class="project-type">Hackathon · Team Challenge</p>
+          <h3>NM Kaunvak’26 Hackathon</h3>
+          <p class="project-description">
+            Collaborated with a team to build a technical solution during a
+            time-limited hackathon challenge at NMIMS Hyderabad.
+          </p>
+          <a class="project-link" href="https://github.com/Omkarsetty" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-label">My toolkit</p>
+        <h2 id="skills-title">Skills &amp; Technologies</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <p>Java, JavaScript, Python, SQL</p>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, React.js, Next.js, Tailwind CSS, Bootstrap</p>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; Databases</h3>
+            <p>Node.js, Express.js, REST APIs, MongoDB, MySQL, PostgreSQL</p>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; Platforms</h3>
+            <p>Git, GitHub, VS Code, FastAPI, Docker, AWS</p>
+          </div>
+          <div class="skill-group skill-group-wide">
+            <h3>Core Subjects</h3>
+            <p>Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems, Computer Networks</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="highlights" aria-labelledby="highlights-title">
+      <p class="section-label">Beyond the projects</p>
+      <h2 id="highlights-title">Highlights</h2>
+      <div class="highlights-grid">
+        <article class="highlight-card">
+          <span class="highlight-icon" aria-hidden="true">01</span>
+          <h3>Problem solving</h3>
+          <p>Solved 100+ data structures and algorithms problems across coding platforms.</p>
+        </article>
+        <article class="highlight-card">
+          <span class="highlight-icon" aria-hidden="true">02</span>
+          <h3>HackerRank</h3>
+          <p>Problem Solving (Intermediate) certification.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section container" id="contact" aria-labelledby="contact-title">
+      <p class="section-label">Let's connect</p>
+      <h2 id="contact-title">Have an opportunity or idea?</h2>
+      <p class="section-subtitle">I'd be happy to connect, learn, and collaborate.</p>
+      <div class="contact-links">
+        <a class="button button-primary" href="mailto:omkarshetty1024@gmail.com">Email me</a>
+        <a class="button button-outline" href="https://www.linkedin.com/in/omkar-shetty-315a7b329/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="button button-outline" href="https://github.com/Omkarsetty" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="button button-outline" href="resume.pdf" download>Download resume ↓</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Medisetty Omkar. Built with HTML &amp; CSS.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
